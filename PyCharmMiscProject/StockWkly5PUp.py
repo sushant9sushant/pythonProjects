@@ -54,6 +54,7 @@ def screen_nse_stocks():
 
     screened_stocks = []
 
+
     # 2. Iterate and apply filters
     for ticker in nse_symbols:
         # yfinance stores data in a multi-level DataFrame, extract the single ticker's data
